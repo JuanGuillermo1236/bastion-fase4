@@ -1,0 +1,2 @@
+# Forzar finales de línea Unix: si Windows mete CRLF, bash falla
+*.sh text eol=lf
